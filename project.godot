@@ -1,0 +1,12 @@
+config_version=5
+[application]
+config/name="Creeklight 2D"
+run/main_scene="res://addons/river_2d/example.tscn"
+config/features=PackedStringArray("4.6","GL Compatibility")
+[display]
+window/size/viewport_width=1152
+window/size/viewport_height=648
+[editor_plugins]
+enabled=PackedStringArray("res://addons/river_2d/plugin.cfg")
+[rendering]
+renderer/rendering_method="gl_compatibility"
